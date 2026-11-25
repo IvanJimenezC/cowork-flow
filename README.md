@@ -99,6 +99,6 @@ To execute unit and integration tests:
 
 ## Roadmap
 - [x] **Sprint 0:** Infrastructure setup (Docker, PostgreSQL, Flyway migrations, RFC 7807 Global Exception Handler, JPA Auditing).
-- [ ] **Sprint 1:** Workspace module (`Space` domain, Specifications filtering, REST API, JUnit/Mockito unit tests).
+- [x] **Sprint 1:** Workspace module (`Space` domain, Specifications filtering, REST API, JUnit/Mockito unit tests).
 - [ ] **Sprint 2:** Booking engine (Time-range overlap validation, dynamic pricing, cancellation policies).
 - [ ] **Sprint 3:** Security layer (Spring Security + JWT authentication & role authorization) & Integration Tests with Testcontainers.
